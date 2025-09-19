@@ -13,3 +13,6 @@ migrations/
 *.egg-info/
 dist/
 build/
+
+experiment.py
+test.py

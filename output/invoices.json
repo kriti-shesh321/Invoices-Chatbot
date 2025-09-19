@@ -1,0 +1,74 @@
+[
+  {
+    "vendor": "CPB Software (Germany) GmbH - Im Bruch 3 - 63897 Miltenberg/Main",
+    "invoice_number": "12345",
+    "invoice_date": "2024-02-01",
+    "due_date": null,
+    "total": 381.12,
+    "total_raw": "381,12",
+    "source_file": "processed_invoice2-0.txt"
+  },
+  {
+    "vendor": "123 Anywhere St., Any City",
+    "invoice_number": "01234",
+    "invoice_date": "2030-02-11",
+    "due_date": "2030-03-11",
+    "total": 400.0,
+    "total_raw": "400",
+    "source_file": "processed_invoice3.txt"
+  },
+  {
+    "vendor": "2022-09-08",
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "total": 90000.0,
+    "total_raw": "90,000.00",
+    "source_file": "processed_invoice4.txt"
+  },
+  {
+    "vendor": "New York, NY 12210",
+    "invoice_number": "Us-001",
+    "invoice_date": "2019-02-11",
+    "due_date": "2019-02-26",
+    "total": 145.0,
+    "total_raw": "145.00",
+    "source_file": "processed_invoice1.txt"
+  },
+  {
+    "vendor": "Lille, Nord, 59000",
+    "invoice_number": "59000",
+    "invoice_date": "2021-12-16",
+    "due_date": "2022-01-15",
+    "total": 2553.91,
+    "total_raw": "2553.91",
+    "source_file": "processed_invoice4-0.txt"
+  },
+  {
+    "vendor": "New York, NY 12210",
+    "invoice_number": "us.001",
+    "invoice_date": "2019-02-11",
+    "due_date": "2019-02-26",
+    "total": 145.0,
+    "total_raw": "145.00",
+    "source_file": "processed_invoice2.txt"
+  },
+  {
+    "vendor": "DEMO - Sliced Invoices Order Number 12345",
+    "invoice_number": "INV-3337",
+    "invoice_date": null,
+    "due_date": null,
+    "total": 93.5,
+    "total_raw": "93.50",
+    "source_file": "processed_invoice1-0.txt"
+  },
+  {
+    "vendor": "0012820",
+    "invoice_number": "0012820",
+    "invoice_date": "2019-08-27",
+    "due_date": "2019-08-27",
+    "total": 2481.25,
+    "total_raw": "2481.25",
+    "source_file": "processed_invoice3-0.txt"
+  }
+]

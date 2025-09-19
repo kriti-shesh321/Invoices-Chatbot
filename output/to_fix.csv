@@ -1,0 +1,4 @@
+source_file,field,raw_value,note
+processed_invoice4.txt,invoice_number,,Missing invoice number
+processed_invoice4.txt,vendor,2022-09-08,Vendor looks like a date
+processed_invoice3-0.txt,vendor,0012820,Vendor is numeric

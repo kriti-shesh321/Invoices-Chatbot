@@ -1,0 +1,45 @@
+LTS yor- ti a INVOICE
+
+1912 Harvest Lane
+New York, NY 12210
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Bill To Ship To Invoice # us.001
+ohn Smith John Smith Invoice Date 11/02/2019
+2 Court Square 3787 Pineview Drive
+New York, NY 12210 Cambridge, MA 12210 POH 231212019
+Due Date 26/02/2019
+ary DESCRIPTION UNIT PRICE ‘AMOUNT
+1 Front and rear brake cables 100.00 100.00
+2 New set of pedal arms 15.00 30.00
+3 Labor 3hrs 5.00 16.00
+Subtotal 145.00
+Sales Tax 6.25% 9.08
+TOTAL $154.06
+Terms & Conditions
+
+Payment is due within 15 days
+
+Please make checks payable to: East Repair Inc.
+
